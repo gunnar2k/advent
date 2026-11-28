@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Day 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<script src="../gift.js" defer></script>
+</head>
+<body>
+<div class="snow" aria-hidden="true"></div>
+<main class="gift" data-gift='{&quot;day&quot;: 1, &quot;year&quot;: 2026, &quot;lang&quot;: &quot;en&quot;, &quot;lockedBody&quot;: &quot;This present opens on {date}.&quot;, &quot;opensIn&quot;: &quot;Opens in&quot;}'>
+  <div class="badge">Day 1</div>
+
+  <button class="present" type="button" aria-label="Tap the present!">
+    <span class="lid"><span class="bow"></span></span>
+    <span class="box"></span>
+    <span class="lock" aria-hidden="true">🔒</span>
+  </button>
+  <p class="hint">Tap the present!</p>
+
+  <section class="locked" hidden>
+    <h1>Not yet, little elf!</h1>
+    <p class="locked-body"></p>
+    <p class="countdown"></p>
+  </section>
+
+  <section class="reveal" hidden>
+    <div class="emoji">🎬</div>
+    <h1>Movie night!</h1>
+    <p class="message">Pick any movie you like — popcorn included. Edit this text in gifts.json.</p>
+    <p class="from">From Santa ❤️</p>
+  </section>
+</main>
+<canvas class="confetti" aria-hidden="true"></canvas>
+<script src="../snow.js"></script>
+</body>
+</html>
